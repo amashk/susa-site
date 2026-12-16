@@ -16,6 +16,8 @@
 
 2.2 The App requests access to your camera, microphone, photos and location only to provide the related features, and only with your permission. You may withdraw any permission at any time in your Device settings; the related features will then be limited.
 
+2.3 **Notifications.** With your permission, the App shows a daily reminder. The reminder is scheduled by the App on your Device and is not sent from the Developer's servers. You may turn notifications off at any time in your Device settings.
+
 ## 3. Information We Receive
 
 3.1 **Usage Data.** The App sends Usage Data to a Service Provider that provides analytics services. Usage Data helps the Developer understand how the App is used and improve it. Usage Data does not include your name, Your Content, Location Data or any information intended to identify you.
@@ -23,6 +25,8 @@
 3.2 **Task updates.** Twice a day, the App checks the Developer's servers for new Tasks. These requests do not include personal information.
 
 3.3 **IP addresses.** As with any internet connection, your IP address may be processed in transit when the App performs the activities described in Sections 3.1 and 3.2. The Developer does not store IP addresses or link them to you or to Usage Data.
+
+3.4 **App updates.** When your Device is connected to Wi-Fi, the App checks the update service of Expo, a Service Provider, for fixes and content updates that can be installed without going through the App Store. These requests include a random identifier of the installation that is not linked to you, the App version, the general Device type and operating system, and, as with any internet request, your IP address. They do not include your name, Your Content or Location Data.
 
 ## 4. How We Use Information
 
@@ -37,6 +41,8 @@
 5.2 Service Providers may be located outside Israel, including in the United States and the European Union.
 
 5.3 When you use the Sharing Feature, the App sends the content you choose directly from your Device to the people or applications you select. That content does not pass through the Developer's servers, and its handling is governed by the privacy policies of the applications you use to share it.
+
+5.4 **Device backup.** If automatic backup (such as Google's Android backup) is turned on for your Device, your Device's operating system may back up App data, including Your Content, to your account with that provider. This backup is performed by your Device and your account, not by the Developer, and is governed by that provider's terms and privacy policy.
 
 ## 6. Retention and Deletion
 
