@@ -22,3 +22,6 @@ ul { padding-inline-start: 22px; }
 li { margin: 6px 0; }
 footer { margin-top: 48px; padding-top: 16px; border-top: 2px dashed var(--soft); color: var(--soft); font-size: 15px; display: flex; flex-wrap: wrap; gap: 8px 20px; }
 .muted { color: var(--soft); font-size: 15px; }
+header.top a.lang { margin-inline-start: auto; font-size: 16px; font-weight: 700; color: var(--royal); }
+.note { background: var(--card); border: 3px solid var(--ink); border-radius: 14px; padding: 10px 16px; margin: 20px 0 24px; font-size: 16px; }
+.note a { font-weight: 800; }
